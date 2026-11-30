@@ -1,0 +1,14 @@
+# Prueba club-lealtad-20261130-01
+- Marca y tipo de embudo: Club Lealtad · `saas-prueba-gratis`
+- Pregunta: ¿qué familia de giros crea clubes a menor costo: alimentos y bebidas de visita frecuente (cafeterías, panaderías, heladerías, paleterías) o belleza y bienestar (barberías, salones, depilación, pilates)?
+- Hipótesis: Si el anuncio muestra una cafetería, entonces la tasa de visita → club creado será mayor que con barbería, porque el dueño de un negocio de visita frecuente alcanza a ver el valor dentro de la prueba (15 días por decisión de Jano del 2026-11-30; antes 7).
+- Métrica de decisión: clubes creados por cada 100 visitas, por giro del anuncio (UTM `utm_content` contra la tabla `tenant`), y clubes con primer sello.
+- Variantes: A (control) anuncios de barbería / B anuncios de cafetería
+- Muestra mínima por variante (cálculo y supuestos): para distinguir 3% de 6% con 95% de confianza y 80% de potencia hacen falta ≈ 750 visitas por variante (1,500 en total). A $6 por visita son ≈ $9,000: **no se alcanza en un mes con $4,000**. El resultado de diciembre será una señal, no un hallazgo. Además, los anuncios comparten conjunto y Meta reparte el gasto de forma desigual: la comparación es orientativa.
+- Presupuesto: sale de la pauta principal de la campaña `club-lealtad|meta|ventas|duenos-ver-pue|202612` · ¿dentro de la bolsa? no usa bolsa
+- Duración prevista: 2 semanas de pauta
+- Criterio de decisión, definido ANTES de empezar: si un giro tiene al menos el doble de clubes creados por visita que el otro y al menos 5 clubes creados, la Fase 2 se produce solo para ese giro. Si no, se mantienen los dos y se acumula muestra.
+- Resultado: (pendiente)
+- Nivel alcanzado: (pendiente)
+- Qué aprendimos: (pendiente)
+- Siguiente paso: (pendiente)
