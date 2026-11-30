@@ -1,0 +1,14 @@
+# Prueba <slug>-AAAAMMDD-nn
+- Marca y tipo de embudo:
+- Pregunta:
+- Hipótesis: Si <cambio>, entonces <efecto en métrica> porque <razón>.
+- Métrica de decisión:
+- Variantes: A (control) / B
+- Muestra mínima por variante (cálculo y supuestos):
+- Presupuesto: monto · ¿dentro de la bolsa? sí/no (si no, aprobación de Jano)
+- Duración prevista:
+- Criterio de decisión, definido ANTES de empezar:
+- Resultado:
+- Nivel alcanzado: señal / candidato a hallazgo
+- Qué aprendimos:
+- Siguiente paso:

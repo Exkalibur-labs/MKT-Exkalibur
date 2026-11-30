@@ -1,0 +1,12 @@
+# Secretos: nunca en el repo
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+# Sistema
+.DS_Store
+# Videos y archivos pesados: no van al repo
+*.mp4
+*.mov
